@@ -19,7 +19,24 @@ custom-forms
     * _add.php_
     * _uninstall.php_
     * _utilities.php_
-* templates
-    * _admin.php_
 * _custom-forms.php_
 * _index.php_
+
+
+# assets
+
+## css
+
+### _admin.css_
+_admin.css_ contains the styles for the modules in the admin panel of WordPress. This includes the additional styles for the edit.php of the Form post type.
+This stylesheet is linked to the head in _custom-forms.php_.
+
+### _main.css_
+This contains the styles used in both admin.css and main.css.
+This stylesheet is linked to the head in _custom-forms.php_.
+
+## js
+
+### inputs
+This directory contains the object classes for all supported input types. See [Inputs](https://github.com/evstod/custom-forms/wiki/Inputs)
+
