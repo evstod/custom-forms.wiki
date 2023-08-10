@@ -18,7 +18,6 @@ custom-forms
 * includes
     * _add.php_
     * _uninstall.php_
-    * _utilities.php_
 * _custom-forms.php_
 * _index.php_
 
@@ -40,3 +39,25 @@ This stylesheet is linked to the head in _custom-forms.php_.
 ### inputs
 This directory contains the object classes for all supported input types. See [Inputs](https://github.com/evstod/custom-forms/wiki/Inputs)
 
+### _form-creator.js_
+This file contains the logic associated with building and saving the form. Any event handlers in the form-creator metabox.
+
+### _inputs.js_
+This contains the Input class, which is implemented by all input classes.
+
+### _submission-rules.js_
+This file contains the logic associated with setting up the submission actions. Any event handlers in the form-creator metabox.
+
+# includes
+
+## _add.php_
+This file contains the backend of the add/edit functionality for Forms.
+
+## _uninstall.php_
+The script to be run for cleanup when uninstalling the plugin from WordPress.
+
+# _custom-forms.php_
+Main Plugin File. Contains the plugin definition and instantiation of the Form post type and settings.
+
+# _index.php_
+A blank file to prevent web navigation to the plugin folder.
